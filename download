@@ -1,0 +1,14 @@
+import pandas as pd
+from sklearn.metrics import accuracy_score
+
+def evaluate(model):
+    df = pd.read_csv("data/Breast_cancer_Reseach.csv")
+    
+    X = df.drop("diagnosis", axis=1)
+    y = df["diagnosis"]
+    
+    predictions = model.predict(X)
+    
+    accuracy = accuracy_score(y, predictions)
+    
+    print("Model Accuracy:", accuracy)

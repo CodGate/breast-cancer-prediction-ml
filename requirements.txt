@@ -1,0 +1,33 @@
+# Breast Cancer Prediction ML Project
+
+This project predicts breast cancer diagnosis using Machine Learning.
+
+## 📂 Dataset
+Breast Cancer Research dataset included in data folder.
+
+## 🚀 Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Random Forest Classifier
+
+## ⚙️ Installation
+
+Clone the repository:
+
+git clone https://github.com/yourusername/breast-cancer-prediction-ml.git
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+## ▶️ Run Project
+
+python main.py
+
+## 📊 Output
+- Trained model saved in models/model.pkl
+- Accuracy printed in terminal
+
+## 👨‍💻 Author
+Dawood
